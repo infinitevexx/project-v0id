@@ -1,0 +1,232 @@
+body {
+    background-color: black;
+    color: white;
+    font-family: 'Space Grotesk', sans-serif;
+    text-align: center;
+    margin: 0;
+
+}
+
+h1 {
+    font-size: 85px;
+    color: white;
+    letter-spacing: 15px;
+    margin: 0;
+}
+
+p {
+    font-size: 18px;
+    color: gray;
+    letter-spacing: 3px;
+
+}
+
+.explore,
+.about,
+.contact-btn {
+    background-color: black;
+    color: white;
+    font-size: 14px;
+    letter-spacing: 2px;
+    border: 1px solid white;
+    border-radius: 25px;
+    width: 200px;
+    height: 45px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-family: 'Space Mono', monospace;
+}
+
+
+
+.explore:hover,
+.about:hover,
+.contact-btn:hover {
+    background-color: white;
+    color: black;
+}
+
+
+.buttons {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+
+.hero,
+.project,
+.about-section,
+.contact-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+
+
+
+
+}
+
+
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: black;
+    height: 70px;
+    padding: 0 40px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+}
+
+.nav-links {
+    display: flex;
+    gap: 40px;
+    font-family: 'Space Mono', monospace;
+
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    color: white;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 40px;
+        letter-spacing: 5px;
+    }
+
+    .buttons {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar {
+        padding: 0 15px;
+        gap: 15px;
+    }
+
+    h2 {
+        font-size: 28px;
+        letter-spacing: 4px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+        letter-spacing: 1px;
+    }
+}
+
+.nav-links a {
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #777777;
+}
+
+.logo {
+    font-size: 20px;
+}
+
+p {
+    font-size: 14px;
+    letter-spacing: 2px;
+    padding: 0 20px;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+.hero {
+    background-image: linear-gradient(to bottom, transparent 60%, black 100%), url("banner.n.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+
+.content-wrapper {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+        url(texture.png);
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-color: black;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero p {
+    animation: fadeIn 1.2s ease-out 0.3s both;
+}
+
+.hero .buttons {
+    animation: fadeIn 1.2s ease-out 0.6s both;
+}
+
+h2 {
+    font-size: 48px;
+    letter-spacing: 8px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+h2::after {
+    content: "";
+    display: block;
+    width: 100px;
+    height: 3px;
+    background-color: white;
+    margin: 20px auto 0;
+}
+
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
